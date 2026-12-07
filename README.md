@@ -20,7 +20,7 @@ The header banner tracks five core metrics with an interactive date-range slicer
 
 - **Total Amount:** Overall sales revenue (`$139M`)
 - **Total Boxes:** Total unit volume shipped (`9M`)
-- **Shipment Count:** Total completed shipments (`25K`)
+- **Shipment Count:** Number of shipments (`25K`)
 - **Total Profit:** Net profit generated (`$79.8M`)
 - **Profit %:** Overall profit margin (`57.41%`)
 
