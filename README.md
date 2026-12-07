@@ -5,7 +5,7 @@
 An interactive Power BI dashboard built on the Awesome Chocolates dataset to monitor core sales and logistics KPIs, compare Current Year vs. Last Year (CY vs. LY) trends, and evaluate product, regional, and salesperson profitability.
 
 ## Dashboard Preview
-![Sales and Shipment Performance Dashboard](Sales_Shipment_Dashboard.png%20%282%29.png)
+![Sales and Shipment Performance Dashboard](sales-shipment-dashboard.png)
 
 ## Key Business Insights
 
